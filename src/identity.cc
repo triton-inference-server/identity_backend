@@ -993,7 +993,7 @@ TRITONBACKEND_ModelInstanceExecute(
             (std::string("request ") + std::to_string(r) +
              ": failed to read input name, error response sent")
                 .c_str());
-        continue;
+        break;
       }
       input_indices.insert(std::stoi(std::string(input_name, 5, -1)));
     }
